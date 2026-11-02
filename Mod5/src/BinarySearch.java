@@ -7,7 +7,6 @@ public class BinarySearch {
         int[] Demo ={-1,-2,2,4,5,7,9} ;
        System.out.print(BS(Demo,0,Demo.length));
 
-
     }
     public static int BS(int[] a,int l, int h){
         if(a == null || l > h)return -1;
