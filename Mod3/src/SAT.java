@@ -5,6 +5,9 @@
 //to estimate the lowest score that will still be admitted.
 
 
+import java.util.Arrays;
+import java.util.Random;
+
 /*
 * I could reverse or use the standard deviation method
 * using the SD 100 value and the average SAT score 1200 to find values
@@ -13,22 +16,16 @@
 * */
 public class SAT {
     public static void main(String[] args) {
-        double[] stud= new double[20000];
+        double[] student= new double[20000];
+        Random rand = new Random();
         for(int i = 0; i < 20000; i++){
-            stud[i] = (Math.random() * 200) + 1100;
+            student[i] = rand.nextGaussian(1200,100);
         }
-        bubbleSort(stud);
-        System.out.print(stud[14999]);
-    }
-    private static void bubbleSort(double[] d){
-        double j = 0;
-        for(int i = 0; i < d.length-1; i++){
-            if(d[i]>d[i+1]){
-                j = d[i+1];
-                d[i+1]=d[i];
-                d[i]=j;
-            }
+        Arrays.sort(student);
+        for (double v : student) {
+            System.out.print(v);
         }
 
     }
+
 }

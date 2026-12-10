@@ -18,12 +18,12 @@ public class Circles {
     //and the coordinates (x,y) for the radius
         for (int i = 0; i < numb; i++) {
             double randRadius =  (Math.random() * (maxR - minR) + minR);
-            double randProb =  (Math.random() * 100);
+            double randProb =  Math.random();
             double x = Math.random();
             double y = Math.random();
             //if the random number is greater than the probability then
             //print an unfilled circle
-            if (randProb < prob) {
+            if (randProb > prob) {
                 //unfilled circle
                 StdDraw.setPenColor(StdDraw.WHITE);
                 StdDraw.filledCircle(x,y, randRadius);

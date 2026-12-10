@@ -17,12 +17,12 @@ public class HashST<Key, Value> {
             this.next = next;
         }
     }
-    public Object keys(){
+    public Object[] keys(){
         int x = 0;
         Object[] n = new Object[lists.length];
         for(int i = 0; i < lists.length-1; i++){
             if(lists[i]!=null){
-                n[x]= lists[i];
+                n[x]= lists[i].key;
                 x++;
             }
 
